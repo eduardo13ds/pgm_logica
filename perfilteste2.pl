@@ -1,0 +1,15 @@
+resposta(1, s).
+resposta(2, n).
+resposta(3, s).
+resposta(4, n).
+resposta(5, n).
+resposta(6, s).
+resposta(7, s).
+resposta(8, s).
+resposta(9, s).
+resposta(10, n).
+resposta(11, n).
+resposta(12, n).
+resposta(13, n).
+resposta(14, n).
+resposta(15, s).
