@@ -49,7 +49,7 @@ Troque `perfilteste1.pl` por `perfilteste2.pl` ou `perfilteste3.pl` se quiser an
 
 ---
 
-## Autor
+## Autores
 
 - Alunos: Fernanda Costa Moraes, Eduardo dos Santos Rodrigues
 
